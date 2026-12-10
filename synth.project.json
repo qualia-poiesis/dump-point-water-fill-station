@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "dump-point-water-fill-station",
+  "domain": "made_world",
+  "work_packet": "TW-13",
+  "entity_iri": "https://qualia.poiesis.org/entities/dump-point-water-fill-station",
+  "entry_source": "source/dump-point-water-fill-station.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
